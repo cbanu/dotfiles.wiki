@@ -1,5 +1,3 @@
-To-Do list:
-
 * add utils.sh utility scripts for:
   * creating symlinks
   * generic sourcing of various configurations (zsh, vim, git, ranger)
